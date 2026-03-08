@@ -9,3 +9,5 @@ CMakeUserPresets.json
 .vscode
 .venv
 lesson23/licenses
+*/.cache/*
+compile_commands.json
